@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "feesVersion": "2026-11-30",
-  "notes": "Valores de referência coletados em 30/11/2026. Shopee: tabela em vigor desde 01/10/2026. Mercado Livre: comissão varia por categoria (Clássico 10-14%, Premium 15-19%); envio Coleta/Agência/Full = reputação verde, pacote 0,3-0,5 kg. Confira na Central do Vendedor.",
+  "feesVersion": "2026-12-01",
+  "notes": "Valores de referência coletados em 30/11/2026 e conferidos em fontes públicas em 01/12/2026. Shopee: tabela em vigor desde 01/10/2026. Mercado Livre: comissão varia por categoria (Clássico 10-14%, Premium 15-19%); envio Coleta/Agência/Full = reputação verde, pacote 0,3-0,5 kg. Confira na Central do Vendedor.",
   "channels": [
     {
       "id": "shopee",
@@ -83,6 +83,7 @@
         {
           "id": "flex",
           "label": "Envios Flex / envio próprio",
+          "note": "Em itens abaixo de R$ 12,50 ou com envio próprio, o custo fixo é uma estimativa e pode ser diferente.",
           "componentLabel": "Custo fixo",
           "brackets": [
             { "min": 0,  "max": 19,   "fixed": 6.25 },
